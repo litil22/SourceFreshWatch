@@ -1,0 +1,7 @@
+{
+  "observations": [
+    {"observed_at": "2026-12-30T08:00:00Z", "measurement": 7.1},
+    {"observed_at": "2026-12-30T10:15:00Z", "measurement": 8.4},
+    {"measurement": 8.9}
+  ]
+}

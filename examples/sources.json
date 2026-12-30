@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "name": "sample-weather-rss",
+      "url": "https://example.org/replace-with-public-rss",
+      "kind": "rss",
+      "stale_after_seconds": 86400,
+      "min_interval_seconds": 300,
+      "timeout_seconds": 15,
+      "max_bytes": 262144
+    },
+    {
+      "name": "sample-observations-json",
+      "url": "https://example.org/replace-with-public-json",
+      "kind": "json",
+      "items_path": ["observations"],
+      "timestamp_path": ["observed_at"]
+    }
+  ]
+}

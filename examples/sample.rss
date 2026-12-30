@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Synthetic demonstration (not a live feed)</title>
+    <item>
+      <title>Simulated reading A</title>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Simulated reading B</title>
+      <pubDate>Wed, 30 Dec 2026 10:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Simulated reading with unavailable timestamp</title>
+    </item>
+  </channel>
+</rss>
